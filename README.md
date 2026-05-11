@@ -40,3 +40,28 @@ Elasticsearch is an optional, but strongly recommended dependency for Zammad. Mo
 
 Elasticsearch is enabled by default in the example `docker-compose.yml` file. It is also by default required to run the "zammad-init" command. Disabling Elasticsearch is possible by setting a special environment variable: `ELASTICSEARCH_ENABLED=false` and loading
 the scenario [disable-elasticsearch-service.yml](scenarios/disable-elasticsearch-service.yml).
+# Zammad Local Deployment
+
+## Requirements
+
+* Docker Desktop
+* Docker Compose
+
+## Start Zammad
+
+
+cd zammad-docker-compose
+docker compose up -d
+
+
+## Open
+
+
+http://localhost:8080
+
+
+## Notes
+
+* First startup takes several minutes
+* Docker Desktop must stay running
+* Minimum 4GB RAM recommended

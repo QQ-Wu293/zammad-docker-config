@@ -50,7 +50,7 @@ the scenario [disable-elasticsearch-service.yml](scenarios/disable-elasticsearch
 ## Start Zammad
 
 
-cd zammad-docker-compose
+cd zammad-docker-config
 docker compose up -d
 
 
